@@ -15,6 +15,6 @@ RUN printf '%s\n' \
 COPY uptime-check.sh /app/uptime-check.sh
 RUN chmod +x /app/uptime-check.sh
 
-ENV CHECK_URL=https://example.com/health
+ENV CHECK_URL="https://monitor:up;check@status.example.com/health"
 
 CMD ["/app/uptime-check.sh"]
