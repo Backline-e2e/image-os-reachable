@@ -1,4 +1,4 @@
-FROM debian:12.4
+FROM debian:12.5
 
 # apt is pinned to a snapshot so wget is the 1.21.3-1+b2 build. Build for
 # linux/amd64: the +b2 rebuild number exists only on amd64.
